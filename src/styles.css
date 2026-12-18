@@ -1,0 +1,89 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
+  color: #1f2937;
+  background: #f3f4f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+}
+
+.app {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 1.75rem;
+}
+
+.app-header h1 {
+  margin: 0 0 0.35rem;
+}
+
+.app-header p {
+  margin: 0 0 1.25rem;
+  color: #4b5563;
+}
+
+.filter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+  max-width: 360px;
+}
+
+.filter-form input {
+  font: inherit;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #9ca3af;
+  border-radius: 8px;
+}
+
+.state {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+}
+
+.state.error {
+  border-color: #fca5a5;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.count {
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.post {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  background: #f9fafb;
+}
+
+.post h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+  text-transform: capitalize;
+}
+
+.post p {
+  margin: 0;
+  color: #374151;
+}
